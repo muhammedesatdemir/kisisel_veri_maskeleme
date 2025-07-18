@@ -35,3 +35,7 @@ python data_masker.py
 4.  **Maskeleme İşlemini Başlatın:** "MASKELE" butonuna tıklayarak işlemi başlatın.
 
 İşlem tamamlandığında, sonuçla ilgili bir bilgilendirme mesajı ve durum panelinde detaylı bir rapor gösterilecektir.
+
+## İletişim
+- ai@iletisim.gov.tr
+- demirmuhammedesat@gmail.com
